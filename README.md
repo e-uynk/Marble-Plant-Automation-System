@@ -67,3 +67,24 @@ To run this application locally from source:
 1. Clone the repository:
    ```bash
    git clone [https://github.com/e-uynk/Marble-Plant-Automation-System.git](https://github.com/e-uynk/Marble-Plant-Automation-System.git)
+
+```
+
+2. Open the solution file in Visual Studio (.NET Framework environment).
+3. Configure your database connection string in the application settings.
+4. Build and run the Windows Forms application project.
+
+---
+
+## 👤 Author
+
+**Esad UYANIK**
+
+* Software Developer
+* [GitHub Profile](https://github.com/e-uynk)
+
+---
+
+## 📄 License
+
+Distributed under the **MIT License**. See `LICENSE` for more information.
