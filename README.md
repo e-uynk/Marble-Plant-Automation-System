@@ -24,19 +24,11 @@ This software replaces legacy workflows with a unified, lightning-fast C# archit
 
 ## ✨ Key Features & Capabilities
 
-* **📦 Raw Material & Inventory Tracking:** 
-  * Comprehensive registration of incoming marble blocks.
-  * Real-time monitoring of tonnage, block dimensions, and storage zones.
-* **⚙️ Advanced Processing & Custom Cutting Management:** 
-  * Specialized configuration panels for various cutting types and custom client dimensions.
-  * Automated waste and loss (**fire**) calculation algorithms to optimize material yields.
-* **🚚 Smart Logistics & Automated Dispatch:** 
-  * Instant auto-fill functionality for registered trucks, carrier companies, and driver credentials.
-  * **Automated Group Notifications:** Instantly dispatches live shipment details (truck brand, model, license plate, and driver info) directly to the transport drivers' active group chat upon load completion.
-* **🔧 Machinery & Maintenance Scheduling:** 
-  * Track active machinery running hours, shift assignments, and periodic maintenance routines to prevent unexpected plant downtime.
-* **👥 Shift & User Management:** 
-  * Secure role-based access control and detailed shift tracking for plant operators and administrative personnel.
+* **📦 Raw Material & Inventory Tracking:** Comprehensive registration of incoming marble blocks, tonnage, and storage zones.
+* **⚙️ Advanced Processing & Custom Cutting Management:** Specialized configuration panels for various cutting types and custom client dimensions, complete with automated waste/loss (**fire**) calculations.
+* **🚚 Smart Logistics & Automated Dispatch:** Instant auto-fill functionality for registered trucks and drivers, featuring an **Automated Notification System** that instantly sends live shipment details directly to the transport drivers' active group chat upon load completion.
+* **🔧 Machinery & Maintenance Scheduling:** Track active machinery running hours, shift assignments, and periodic maintenance routines to prevent unexpected plant downtime.
+* **👥 Shift & User Management:** Secure role-based access control and detailed shift tracking for plant operators and administrative personnel.
 
 ---
 
@@ -49,13 +41,22 @@ This software replaces legacy workflows with a unified, lightning-fast C# archit
 
 ---
 
-## 📸 Application Screenshots
+## 📸 Application Screenshots (Workflow Order)
 
-*(You can showcase your application interfaces below by placing your screenshots into an `assets/` folder)*
-
-| Dashboard & Main Panel | Operational Workflow |
+### 1. Authentication & System Entry
+| Login / Input Panel | Home Page / Dashboard |
 | :---: | :---: |
-| ![Dashboard](assets/dashboard.png) | ![Operations](assets/operations.png) |
+| ![Input Panel](input%20panel.png) | ![Home Page](home%20page.png) |
+
+### 2. Core Plant Management & Operations
+| Staff & Shift Screen | Block Recording Screen | Live Stock Management |
+| :---: | :---: | :---: |
+| ![Staff & Shift](staff%20and%20shift%20screen.png) | ![Block Recording](block%20recording%20screen.png) | ![Live Stock](live%20stock%20management%20screen.png) |
+
+### 3. Production, Planning & Logistics
+| Production Planning & CRM | In Progress Screen | Shipment Management | Smart Machine Monitoring |
+| :---: | :---: | :---: | :---: |
+| ![Production Planning](production%20planning%20and%20CRM%20screen.png) | ![In Progress](in%20progress%20screen.png) | ![Shipment Management](shipment%20management%20screen.png) | ![Smart Machine](smart%20machine%20monitoring%20screen.png) |
 
 ---
 
